@@ -88,7 +88,6 @@ namespace Pong
 			_isResetting = false;
 		}
 
-
 		private void ResetBall()
 		{
 			_rb2d.linearVelocity = Vector2.zero;
@@ -102,6 +101,5 @@ namespace Pong
 			initialDirection.y = UnityEngine.Random.Range(-1f, 1f);
 			_rb2d.linearVelocity = _speed * initialDirection.normalized;
 		}
-
 	}
 }
